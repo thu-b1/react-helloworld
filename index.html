@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>react-helloworld</title>
+    <style>
+      .student-name,
+      .student-major {
+        cursor: pointer;
+        transition: color 0.3s ease, text-shadow 0.3s ease, transform 0.3s ease;
+      }
+
+      .student-name:hover,
+      .student-major:hover {
+        color: #eab308;
+        text-shadow: 0 0 8px rgba(234, 179, 8, 0.5);
+        transform: translateX(6px);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <h3 class="student-name">28-Bùi Thị Anh Thư</h3>
+    <h4 class="student-major">Chuyên ngành: cntt</h4>
+
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
