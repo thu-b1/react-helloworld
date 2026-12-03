@@ -1,5 +1,11 @@
 # React + Vite
 
+## GitHub Pages
+
+Trang web được triển khai tự động lên GitHub Pages qua GitHub Actions sau mỗi lần đẩy code lên nhánh `main`.
+
+Sau lần deploy đầu tiên, mở: https://thu-b1.github.io/react-helloworld/
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
